@@ -1,0 +1,13 @@
+# WordPress inutiles
+wp-content/uploads/
+wp-content/cache/
+wp-config.php
+
+# Mac
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Logs
+*.log

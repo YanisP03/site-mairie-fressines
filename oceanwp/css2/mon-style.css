@@ -1,0 +1,219 @@
+/*style formulaire démarches*/
+
+/* ----- Importer la police Salsa ----- */
+@import url('https://fonts.googleapis.com/css2?family=Salsa&display=swap');
+
+/* ----- Appliquer la police Salsa partout ----- */
+.wpcf7-form {
+    font-family: 'Salsa', cursive;
+}
+
+/* ----- Style global du formulaire ----- */
+.wpcf7-form {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: auto;
+}
+
+/* ----- Style des labels ----- */
+.wpcf7-form label {
+    display: block;
+    font-weight: bold;
+    color: #0E881E;
+    margin-bottom: 5px;
+}
+
+/* ----- Style des champs de saisie ----- */
+.wpcf7-form input[type="text"],
+.wpcf7-form input[type="email"],
+.wpcf7-form input[type="tel"],
+.wpcf7-form input[type="date"],
+.wpcf7-form input[type="time"],
+.wpcf7-form select,
+.wpcf7-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #31A240;
+    border-radius: 6px;
+    background: white;
+    font-size: 16px;
+    color: #333;
+    outline: none;
+    transition: 0.3s;
+    font-family: 'Salsa', cursive;
+}
+
+.wpcf7-form input:focus,
+.wpcf7-form select:focus,
+.wpcf7-form textarea:focus {
+    border-color: #0E881E;
+    box-shadow: 0px 0px 5px rgba(14, 136, 30, 0.5);
+}
+
+/* ----- Bouton Envoyer personnalisé ----- */
+.wpcf7-submit {
+    background: #31A240 !important; /* Vert principal */
+    color: white !important;
+    border: none !important;
+    padding: 14px 20px !important;
+    font-size: 18px !important;
+    font-weight: bold !important;
+    border-radius: 6px !important;
+    cursor: pointer !important;
+    text-align: center !important;
+    width: 100% !important;
+    transition: all 0.3s ease-in-out !important;
+    font-family: 'Salsa', cursive !important;
+}
+
+/* ----- Effet au survol ----- */
+.wpcf7-submit:hover {
+    background: #0E881E !important; /* Vert foncé */
+    transform: scale(1.05);
+}
+
+
+/* ----- Style du message d'erreur ----- */
+.wpcf7-not-valid-tip {
+    color: #D8000C;
+    font-size: 14px;
+}
+
+/* ----- Style du message de succès ----- */
+.wpcf7-mail-sent-ok {
+    background: #0E881E;
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* ----- Style du message d'échec ----- */
+.wpcf7-validation-errors {
+    background: #D8000C;
+    color: white;
+    padding: 12px;
+    border-radius: 6px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* ----- Style météo ----- */
+.weather-container {
+    display: flex !important;
+    justify-content: flex-start !important; /* Aligne le contenu à gauche */
+    align-items: center !important;
+    width: 100vw !important; 
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 20px !important;
+    box-sizing: border-box !important;
+}
+
+.weather-container * {
+    text-align: left !important; /* Aligne le texte à gauche */
+    flex-wrap: wrap !important;
+    max-width: 100% !important;
+    font-size: 2.1rem !important; /* Augmente la taille du texte */
+}
+
+.weather-container .weather-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start; /* Aligne les blocs internes à gauche */
+    width: 100%;
+}
+
+
+
+/* ----- Entête épinglé ----- */
+/* En-tête fixe propre */
+.elementor-element-f54458d {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+    height: 90px; /* Entête un peu plus petite sur mobile */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo taille normale (mobile) */
+.elementor-element-f54458d img {
+    max-height: 90px; /* Légèrement réduit pour s'adapter */
+    height: auto;
+    width: auto;
+    object-fit: contain;
+}
+
+/* Padding du body pour mobile */
+body {
+    padding-top: 90px; /* Pour éviter que le contenu ne soit caché */
+}
+
+/* Pour les écrans tablette et plus (>= 600px) */
+@media (min-width: 600px) {
+    .elementor-element-f54458d {
+        height: 100px; /* Taille classique pour tablette */
+    }
+
+    .elementor-element-f54458d img {
+        max-height: 110px; /* Logo plus grand sur tablette */
+    }
+
+    body {
+        padding-top: 100px;
+    }
+}
+
+/* Pour les écrans larges (PC, >= 1024px) */
+@media (min-width: 1024px) {
+    .elementor-element-f54458d {
+        height: 150px; /* Entête plus grande sur PC */
+    }
+
+    .elementor-element-f54458d img {
+        max-height: 140px; /* Logo bien visible sur PC */
+    }
+
+    body {
+        padding-top: 150px;
+    }
+}
+
+/* Positionnement du logo CityAll en haut à gauche du carrousel */
+.elementor-element-ca9af21 {
+    position: absolute !important;
+    top: 20px !important;
+    left: 20px !important;
+    z-index: 9999 !important; /* Bien au-dessus */
+    width: auto !important;
+    height: auto !important;
+}
+
+/* Ajustement de l’image à l’intérieur */
+.elementor-element-ca9af21 img {
+    width: 80px !important;
+    height: auto !important;
+    display: block !important;
+}
+
+/* 📱 Version mobile : repositionner et réduire */
+@media (max-width: 768px) {
+    .elementor-element-ca9af21 {
+        top: 10px !important;
+        left: 10px !important;
+    }
+
+    .elementor-element-ca9af21 img {
+        width: 60px !important;
+    }
+}
